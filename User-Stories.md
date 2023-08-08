@@ -130,14 +130,14 @@
 
 ## Drag and Drop Cards between Lists
 
-## Move Cards between Lists
+### Move Cards between Lists
 * As a logged in user, I want to be able to rearrange task cards by dragging and dropping them between different lists within a project board.
   * When I'm on the /boards/:id page:
     * I can click and hold a task card, then drag it to another list within the same project board.
     * Upon releasing the card, it should appear in the new list position.
       * So that I can prioritize tasks and organize project workflow more efficiently.
 
-## Reorder Cards within Lists
+### Reorder Cards within Lists
 * As a logged in user, I want to be able to rearrange the order of task cards within a single list by dragging and dropping them.
   * When I'm on the /boards/:id page and within a specific list:
     * I can click and hold a task card, then reorder it by dragging it up or down within the same list.
