@@ -98,3 +98,48 @@
   * When I'm on the /cards/:id page:
     * I can click "Delete" to permanently delete a card that is in a project I own or am collaborating on and remove its associated comments.
       * So that if a task is no longer needed for the project, it can be easily removed.
+
+## Comments
+
+### Create a Comment 
+
+* As a logged in user, I want to be able to add comments to task cards within projects.
+  * When I'm on the /cards/:id page:
+    * I can type and submit a comment in a designated comment section related to the specific task card.
+      * So that I can provide feedback, updates, or relevant information to the project.
+
+### View Comments
+* As a logged in user, I want to be able to view comments associated with task cards.
+  * When I'm on the /cards/:id page:
+    * I can see a list of comments below the task card, displaying the commenter's name, timestamp, and the comment content.
+      * So that I can stay updated on discussions and interactions related to the task.
+
+### Edit Comments
+* As a logged in user, I want to be able to edit comments that I've previously posted on task cards.
+  * When I'm on the /cards/:id page:
+    * I can locate the comment I wish to edit and click on an "Edit" option within the comment interface.
+    * I can then modify the comment's content and save the changes.
+      * So that I can correct mistakes or update my comments for accuracy.
+
+### Delete Comments
+* As a logged in user, I want to be able to delete comments that I've posted on task cards.
+  * When I'm on the /cards/:id page:
+    * I can find the comment I want to remove and click on a "Delete" option within the comment interface.
+    * The comment will be permanently removed from the card's comment section.
+      * So that I can remove irrelevant or outdated comments and keep the discussion focused.
+
+## Drag and Drop Cards between Lists
+
+## Move Cards between Lists
+* As a logged in user, I want to be able to rearrange task cards by dragging and dropping them between different lists within a project board.
+  * When I'm on the /boards/:id page:
+    * I can click and hold a task card, then drag it to another list within the same project board.
+    * Upon releasing the card, it should appear in the new list position.
+      * So that I can prioritize tasks and organize project workflow more efficiently.
+
+## Reorder Cards within Lists
+* As a logged in user, I want to be able to rearrange the order of task cards within a single list by dragging and dropping them.
+  * When I'm on the /boards/:id page and within a specific list:
+    * I can click and hold a task card, then reorder it by dragging it up or down within the same list.
+    * Upon releasing the card, it should appear in the new position within the list.
+      * So that I can adjust the priority of tasks within a specific project phase.
